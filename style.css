@@ -1,0 +1,47 @@
+header{
+    text-align: center;
+    background-image: url(fondo1.jpg);
+    padding-bottom: 80px;
+    color: white;
+
+}
+
+img{
+    height: 50px;
+    width: 50px;
+}
+
+.div{
+    padding-bottom: 20px;
+    padding-top: 20px;
+    width: 1400px;
+    margin: 0 auto;
+}
+
+.navbar{
+    padding-top: 20px;
+    margin-left: 100px;
+}
+
+.div1{
+    margin-top: 80px;
+}
+
+.div1 p{
+    padding-bottom: 20px;
+}
+
+.active {
+  font-weight: 700;           
+  color: #cccccc;             
+}
+
+.box {
+  font-weight: 400;          
+  color: #999999;             
+}
+
+
+.nav-link {
+  color: white; 
+}
